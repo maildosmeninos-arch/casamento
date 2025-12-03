@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nosso Casamento — Galeria</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="mobile-frame" id="app">
+    <header class="profile-header">
+      <img src="profile.jpg" alt="Foto de Perfil" class="profile-pic" id="profile-pic" />
+      <h1>Nosso Casamento</h1>
+      <div class="stats">
+        <div><strong id="post-count">0</strong><span> fotos</span></div>
+        <div><strong id="total-likes">0</strong><span> ❤️</span></div>
+      </div>
+    </header>
+
+    <main>
+      <div id="gallery" class="gallery" aria-live="polite"></div>
+      <div id="loader" class="loader">A carregar mais fotos…</div>
+    </main>
+  </div>
+
+  <!-- Modal -->
+  <div id="modal" class="modal hidden" role="dialog" aria-modal="true" aria-hidden="true">
+    <div class="modal-backdrop" id="modal-backdrop"></div>
+    <div class="modal-panel" role="document">
+      <button class="close" id="close-modal" aria-label="Fechar">×</button>
+      <div class="modal-body">
+        <figure class="modal-image-wrap">
+          <img id="modal-img" src="" alt="Foto" />
+        </figure>
+        <div class="modal-side">
+          <div class="modal-meta">
+            <button id="like-btn" class="icon">❤️</button>
+            <a id="download-btn" class="icon" download>⬇️ Baixar</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+<script src="app.js" defer></script>
+</body>
+</html>
